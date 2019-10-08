@@ -1,11 +1,5 @@
 This is meant to be a **manifest** for PyOWM version 3
 
-## Community interactions
-- Ask the community to prioritize new v3 features
-- Ask the community to propose new features for v3
-- Ask the community help with development of support for paid OWM APIs features
-
-
 ## Supported OWM APIs
 - Agro APIs
     - Polygons
@@ -47,6 +41,7 @@ This is meant to be a **manifest** for PyOWM version 3
  - ~~dropped old PyOWM history retrieval features as today they're usable only with OWM paid plans~~
  - [rename weather forecast functions](https://github.com/csparpa/pyowm/issues/42)
  - ~~Refactor `CityIDRegistry` to `commons`~~
+ - [Add timezone to Weather objects](https://github.com/csparpa/pyowm/issues/293)
 
 ## Companion docs
 - migration guide from V2 to V3
