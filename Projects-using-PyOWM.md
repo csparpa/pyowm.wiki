@@ -23,5 +23,8 @@ PyOWM is currently used by many cool projects, here are the most notable ones
 Moreover, PyOWM is mentioned in tons of **Internet blog posts** written by Raspberry Pi and Arduino enthusiasts.
 
 # Commercial projects using PyOWM
-
+  - PyOWM is of course taught in the **"Python for Everyday Life" video course authored by me** and edited by Packt Publishing. You can buy it at:
+    - [Packt Publishing website](https://www.packtpub.com/eu/application-development/python-everyday-life-video)
+    - [Udemy website](https://www.udemy.com/course/python-for-everyday-life/)
+    - [O'Reilly website](https://www.oreilly.com/library/view/python-for-everyday/9781788621953/)
   - PyOWM is used (and taught!) in one of the pay-what-you-want courses on [Next.xyz](https://www.next.xyz/public/course/python-open-weather-map)
