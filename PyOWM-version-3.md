@@ -46,7 +46,7 @@ This is meant to be a **manifest** for PyOWM version 3
 - migration guide from V2 to V3
 - remove most of the development-oriented docs: users tipically don't care about it
 - [add code recipes](https://github.com/csparpa/pyowm/issues/262) and corresponding integration tests
-- [document PyOWM 2 maintenance timeline](https://github.com/csparpa/pyowm/issues/265)
+- ~~[document PyOWM 2 maintenance timeline](https://github.com/csparpa/pyowm/issues/265)~~
 
 ## Wiki
 - Wiki pages must NOT serve as documentation sources! Therefore docs-like pages must be removed and links to them shall be replaced to links to the actual Readthedocs documentation pages
