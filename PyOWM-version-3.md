@@ -43,7 +43,7 @@ This is meant to be a **manifest** for PyOWM version 3
  - ~~[Add timezone to Weather objects](https://github.com/csparpa/pyowm/issues/293)~~
 
 ## Companion docs
-- migration guide from V2 to V3
+-  ~~migration guide from V2 to V3~~
 - remove most of the development-oriented docs: users tipically don't care about it
 - [add code recipes](https://github.com/csparpa/pyowm/issues/262) and corresponding integration tests
 - ~~[document PyOWM 2 maintenance timeline](https://github.com/csparpa/pyowm/issues/265)~~
