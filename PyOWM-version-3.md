@@ -41,7 +41,7 @@ This is meant to be a **manifest** for PyOWM version 3
  - ~~[rename weather forecast functions](https://github.com/csparpa/pyowm/issues/42)~~
  - ~~Refactor `CityIDRegistry` to `commons`~~
  - ~~[Add timezone to Weather objects](https://github.com/csparpa/pyowm/issues/293)~~
- - [More wind units conversions](https://github.com/csparpa/pyowm/issues/188)
+ - ~~[More wind units conversions](https://github.com/csparpa/pyowm/issues/188)~~
 
 ## Companion docs
 -  ~~migration guide from V2 to V3~~
