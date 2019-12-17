@@ -22,7 +22,7 @@ This is meant to be a **manifest** for PyOWM version 3
 - ~~finalize deprecations already foreseen for v3~~
 - ~~[dict configuration](https://github.com/csparpa/pyowm/issues/248)~~
 - ~~remove caches: pyowm won't feature any caching mechanism, that will be on the client's~~
-- make a consistent Exceptions hierarchy and use it
+- ~~make a consistent Exceptions hierarchy and use it~~
 - [async/awaitable API calls](https://github.com/csparpa/pyowm/issues/246)
 - ~~[HTTP/SOCKS proxies support](https://github.com/csparpa/pyowm/issues/233)~~
 - [installable on Linux also via `apt` and `rpm`](https://github.com/csparpa/pyowm/issues/98)
