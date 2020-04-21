@@ -27,7 +27,7 @@ This is meant to be a **manifest** for PyOWM version 3
 - [installable on Linux also via `apt` and `rpm`](https://github.com/csparpa/pyowm/issues/98)
 - ~~No more Dockerfiles or Docker images~~
 - ~~HTTP calls timeout is increased to 5 seconds (to allow to safely download satellite images)~~
-- [Use SSL is the default option](https://github.com/csparpa/pyowm/issues/303)
+- ~~[Use SSL is the default option](https://github.com/csparpa/pyowm/issues/303)~~
 
 ## AgroAPI new features
  - [NDVI History](https://github.com/csparpa/pyowm/issues/274)
