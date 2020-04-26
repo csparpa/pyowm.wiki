@@ -5,7 +5,10 @@ PyOWM is currently used by many cool projects, here are the most notable ones
   - project **[Home Assistant](https://home-assistant.io/)**
   - **Raspberry PI** website: a **[learning tutorial](https://www.raspberrypi.org/learning/microbit-meteorologist/)** and the nice **["Window on the weather" project](https://projects.raspberrypi.org/en/projects/window-on-the-weather)**
   - **Mycroft** Artificial Intelligence System has a [Weather Skill](https://github.com/MycroftAI/skill-weather) based on PyOWM
-  - the **[Jarvis personal assistant for Linux](https://github.com/sukeesh/Jarvis)**
+  - **Personal assistant and all things related**
+     - the **[Jarvis](https://github.com/sukeesh/Jarvis)** personal assistant for Linux
+     - the **[Dragonfire](https://github.com/DragonComputer/Dragonfire)** personal assistant for Ubuntu-based Linux systems
+     - the **[Kalliope](https://github.com/kalliope-project/kalliope)** framework allowing you to create personal assistants
   - **Bots!**
      - Chatbots for [Facebook](http://blog.apcelent.com/create-a-facebook-messenger-bot-with-python-flask.html) and [Telegram](https://chatbotslife.com/tutorial-creating-a-basic-weather-chatbot-fb80248941b9) platforms
      - Mr.Surendran built a [bot to monitor his garden status](https://surendran.info/the-garden-bot/) - powered by Raspberry, Arduino and of course PyOWM
