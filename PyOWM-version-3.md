@@ -31,7 +31,7 @@ This is meant to be a **manifest** for PyOWM version 3
 - ~~[Use SSL is the default option](https://github.com/csparpa/pyowm/issues/303)~~
 
 ## OneCallAPI new features
- - [Added support](https://github.com/csparpa/pyowm/issues/301)
+ - ~~[Added support](https://github.com/csparpa/pyowm/issues/301)~~
 
 ## AgroAPI new features
  - [NDVI History](https://github.com/csparpa/pyowm/issues/274)
