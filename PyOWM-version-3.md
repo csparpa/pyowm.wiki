@@ -1,6 +1,7 @@
 This is meant to be a **manifest** for PyOWM version 3
 
 ## Supported OWM APIs
+- OneCall API
 - Agro APIs
     - Polygons
     - Soil
@@ -28,6 +29,9 @@ This is meant to be a **manifest** for PyOWM version 3
 - ~~No more Dockerfiles or Docker images~~
 - ~~HTTP calls timeout is increased to 5 seconds (to allow to safely download satellite images)~~
 - ~~[Use SSL is the default option](https://github.com/csparpa/pyowm/issues/303)~~
+
+## OneCallAPI new features
+ - [Added support](https://github.com/csparpa/pyowm/issues/301)
 
 ## AgroAPI new features
  - [NDVI History](https://github.com/csparpa/pyowm/issues/274)
