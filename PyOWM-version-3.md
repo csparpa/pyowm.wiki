@@ -1,13 +1,12 @@
 This is meant to be a **manifest** for PyOWM version 3
 
 ## Supported OWM APIs
-- OneCall API
 - Agro APIs
     - Polygons
     - Soil
     - Satellite Imagery
     - MORE TBD
-- Weather API --> **transition to Agro weather API???**
+- Weather API
 - Stations API
 - UV Index API
 - Air Pollution API
@@ -25,22 +24,15 @@ This is meant to be a **manifest** for PyOWM version 3
 - ~~remove caches: pyowm won't feature any caching mechanism, that will be on the client's~~
 - ~~make a consistent Exceptions hierarchy and use it~~
 - ~~[HTTP/SOCKS proxies support](https://github.com/csparpa/pyowm/issues/233)~~
-- [installable on Linux also via `apt` and `rpm`](https://github.com/csparpa/pyowm/issues/98)
 - ~~No more Dockerfiles or Docker images~~
 - ~~HTTP calls timeout is increased to 5 seconds (to allow to safely download satellite images)~~
 - ~~[Use SSL is the default option](https://github.com/csparpa/pyowm/issues/303)~~
-
-## OneCallAPI new features
- - ~~[Added support](https://github.com/csparpa/pyowm/issues/301)~~
-
-## AgroAPI new features
- - [NDVI History](https://github.com/csparpa/pyowm/issues/274)
- - [Roadmap for remaining AgroAPI endpoints implementation](https://github.com/csparpa/pyowm/issues/273)
 
 ## PollutionAPI and UVIndexAPI new features
  - ~~both will feature a Manager object, which will be instantiated by the new OWM entry point~~
 
 ## WeatherAPI features
+ - ~~[Added support for OneCall endpoints](https://github.com/csparpa/pyowm/issues/301)~~
  - ~~dropped old PyOWM history retrieval features as today they're usable only with OWM paid plans~~
  - ~~[rename weather forecast functions](https://github.com/csparpa/pyowm/issues/42)~~
  - ~~Refactor `CityIDRegistry` to `commons`~~
