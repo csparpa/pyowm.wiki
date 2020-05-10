@@ -1,5 +1,4 @@
 ## Table of Contents
- - [Build and pull Docker image](#docker_img)
  - [Distribution channels](#dist_channels)
  - [GitHub Wiki management](#gh_wiki)
  - [Installing multiple Python versions](#multiple_pys)
@@ -7,35 +6,6 @@
  - [Releasing](#releasing)
 
 
-<a name="docker_img"></a>
-## Build and push Docker image
-
-Build the Docker images with:
-
-```shell
-cd <pyowm-root-dir>/scripts
-bash generate_docker_images.sh
-```
-
-Start containers with:
-```shell
-docker run -d --name pyowm <image-name>
-```
-
-Run Tox tests on containers
-```shell
-docker exec -ti pyowm tox
-```
-
-
-### Releasing on DockerHub
-
-Push to DockerHub all images that have been buit
-```shell
-cd <pyowm-root-dir>/scripts
-# (if you get unauthorized error, use: docker login)
-bash publish_to_dockerhub.sh
-```
 
 <a name="dist_channels"></a>
 ## Distribution channels
