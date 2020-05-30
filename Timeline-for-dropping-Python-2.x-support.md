@@ -39,9 +39,3 @@ The `v2.9-LTS` branch will be operated **until January, 1st 2020**. After that d
 After branching out the `v2.9-LTS` branch, the `develop` branch will **remove support to Python 2.x (as part of release 2.10)**.
 
 This means that from release 2.10 on, PyOWM will only work on Python 3.x
-
-
-# Timeline
-Here is a visual representation of the timeline:
-
-![Python 2.x support dropping timeline](http://i63.tinypic.com/34dnabo.jpg)
