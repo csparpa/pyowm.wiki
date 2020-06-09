@@ -31,3 +31,6 @@ Moreover, PyOWM is mentioned in tons of **Internet blog posts** written by Raspb
     - [Udemy website](https://www.udemy.com/course/python-for-everyday-life/)
     - [O'Reilly website](https://www.oreilly.com/library/view/python-for-everyday/9781788621953/)
   - PyOWM is used (and taught!) in one of the pay-what-you-want courses on [Next.xyz](https://www.next.xyz/public/course/python-open-weather-map)
+
+# Reserch
+  - Apparently, PyOWM was used to gather data [in this Harvard paper](https://scholar.harvard.edu/files/kleelerner/files/20200521_harvard_-_weather_conditions_and_covid-19_transmission-_estimates_and_projections.pdf) that studies if COVID-19 spread and weather conditions are correlated
