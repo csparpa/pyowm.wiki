@@ -14,6 +14,7 @@ Here's the changelog:
   - now it is possible to obtain weather icons in 2 sizes (2x, 4x)
   - all PyOWM timestamps are now timezone-aware
   - now PyOWM exposes a list of OWM supported languages (`pyowm.constants.LANGUAGES`)
+  - added an FAQ page to the documentation
 
 - Bugfixes:
   - tons on the documentation
