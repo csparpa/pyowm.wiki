@@ -1,3 +1,26 @@
+What's new in Release 3.1.0
+----------------------------
+3.0 was not "ripe" in terms of documentation and a few weird thing happened on the OWM API side with API keys
+Many of you helped out to notify documentation bugs, implement OneCall features and confirming the API key behaviour - thanks!
+
+Here's the changelog:
+
+- New features:
+  - Support for OneCall minutely forecast data
+
+- Enhancements:
+  - OneCall calls now support [`units` and `exclude` parameters](https://openweathermap.org/api/one-call-api)
+  - queries to weather objects now support new visibility distance (miles) and barometric pressure (InHG) units
+  - now it is possible to obtain weather icons in 2 sizes (2x, 4x)
+  - all PyOWM timestamps are now timezone-aware
+  - now PyOWM exposes a list of OWM supported languages (`pyowm.constants.LANGUAGES`)
+
+- Bugfixes:
+  - tons on the documentation
+  - removed dependency version pinning on `PySocks`
+  - patched wrong subdomains for paid API calls
+
+
 What's new in Release 3.0.0
 ---------------------------
 This is a _major_ release.
