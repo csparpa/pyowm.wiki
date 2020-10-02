@@ -1,3 +1,9 @@
+What's new in Release 3.1.1
+----------------------------
+- Bugfixes:
+  - Minutely rain data on OneCall calls were not read by PyOWM
+  - Fixed bugs in code recipes
+
 What's new in Release 3.1.0
 ----------------------------
 3.0 was not "ripe" in terms of documentation and a few weird thing happened on the OWM API side with API keys
