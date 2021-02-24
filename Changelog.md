@@ -1,3 +1,27 @@
+What's new in Release 3.2.0
+---------------------------
+- **New features**
+  - Support for new [AirPollution API](https://openweathermap.org/api/air-pollution) encompassing current, historical and forecast air pollution indicators and air quality index
+  - Support for new [Geocoding API](https://openweathermap.org/api/geocoding-api)
+  - Python 3.9 supported
+  - New matching method for `CityIDRegistry`: `startswith`
+
+- **Enhancements**
+  - added probability of precipitation in OneCall API responses
+
+- **Bugfixes**
+  - fixed many typos in the documentation (code recipes)
+
+- **Security**
+  - Automatic fixes nailed by Dependabot
+
+- **Deprecations introduced**
+   - will be removed in version 4.0.0:
+     - `AirPollutionManager.coindex_around_coords`
+     - `AirPollutionManager.ozone_around_coords`
+     - `AirPollutionManager.no2index_around_coords`
+     - `AirPollutionManager.so2index_around_coords`
+
 What's new in Release 3.1.1
 ----------------------------
 - Bugfixes:
