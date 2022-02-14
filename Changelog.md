@@ -1,3 +1,21 @@
+What's new in Release 3.3.0
+---------------------------
+
+- **New features**
+  - [380](https://github.com/csparpa/pyowm/issues/380) Implemented [National Weather Alerts](https://openweathermap.org/api/one-call-api#listsource) support
+  - [376](https://github.com/csparpa/pyowm/issues/376) Now PyOWM uses SQLite instead of files to internally store city data. `CityIDRegistry` interface has changed but in a retrocompatible way
+
+- **Enhancements**
+  - [381](https://github.com/csparpa/pyowm/issues/381) Now it is possible to specify how many times to retry an API call
+  - Documentation enhancements
+
+- **Bugfixes**
+  - [379](https://github.com/csparpa/pyowm/issues/379) Experimental fix for `404` errors on Agromonitor API satellite image search 
+  - [387](https://github.com/csparpa/pyowm/issues/387) Fixed lat/lon swap bug on Airpollution API
+  - [389](https://github.com/csparpa/pyowm/pull/389) Fixed wrong city name in City ID database
+
+
+
 What's new in Release 3.2.0
 ---------------------------
 - **New features**
